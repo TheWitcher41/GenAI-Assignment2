@@ -1,0 +1,28 @@
+# Task 3: Image Generation with Diffusion Transformers
+# SiT (Scalable Interpolant Transformer) with REG
+#
+# Based on paper: "Representation Entanglement for Generation:
+# Training Diffusion Transformers Is Much Easier Than You Think"
+
+# Core dependencies (PyTorch 2.6+ for CVE-2025-32434 fix)
+torch>=2.6.0
+torchvision>=0.21.0
+numpy>=1.24.0
+
+# Safe model loading
+safetensors>=0.4.0
+
+# Image processing
+Pillow>=10.0.0
+
+# Logging and visualization
+tensorboard>=2.15.0
+tqdm>=4.66.0
+matplotlib>=3.7.0
+scipy>=1.10.0
+
+# Optional: Proper FID/IS metrics
+# torchmetrics>=1.0.0
+
+# DINOv2 is loaded via torch.hub from facebookresearch/dinov2
+# tkinter is included with Python (for GUI)
